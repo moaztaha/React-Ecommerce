@@ -84,7 +84,7 @@ function Product({ item }) {
             <div>
               <button
                 onClick={() => {
-                  navigate("/cart");
+                  navigate("/favorite");
                 }}
                 className="toast-btn">
                 View Favorites
@@ -107,7 +107,7 @@ function Product({ item }) {
             <div>
               <button
                 onClick={() => {
-                  navigate("/cart");
+                  navigate("/favorite");
                 }}
                 className="toast-btn">
                 View Favorites
