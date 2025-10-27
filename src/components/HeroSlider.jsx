@@ -31,7 +31,7 @@ function HeroSlider() {
                 <p>Windows Xp/10/7/8 Ps3, Tv Box</p>
                 <Link to="/"> Shop Now </Link>
               </div>
-              <img src="/src/img/banner_Hero1.jpg" alt="" />
+              <img src="/banner_Hero1.jpg"  />
             </SwiperSlide>
 
             <SwiperSlide>
@@ -43,7 +43,7 @@ function HeroSlider() {
                 <p>Windows Xp/10/7/8 Ps3, Tv Box</p>
                 <Link to="/"> Shop Now </Link>
               </div>
-              <img src="/src/img/banner_Hero2.jpg" alt="" />
+              <img src="/banner_Hero2.jpg"  />
             </SwiperSlide>
 
             <SwiperSlide>
@@ -55,7 +55,7 @@ function HeroSlider() {
                 <p>Windows Xp/10/7/8 Ps3, Tv Box</p>
                 <Link to="/"> Shop Now </Link>
               </div>
-              <img src="/src/img/banner_Hero3.jpg" alt="" />
+              <img src="/banner_Hero3.jpg"  />
             </SwiperSlide>
           </Swiper>
         </div>
